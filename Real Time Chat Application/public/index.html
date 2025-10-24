@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Real-Time Chat App</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>💬 Real-Time Chat</h1>
+      <div id="status" class="status">🔴 Not Connected</div>
+    </header>
+
+    <main>
+      <aside class="sidebar">
+        <div class="join-box">
+          <input id="usernameInput" type="text" placeholder="Enter username" />
+          <button id="joinBtn">Join Chat</button>
+        </div>
+        <h3>Online Users</h3>
+        <ul id="usersList" class="users-list"></ul>
+      </aside>
+
+      <section class="chat">
+        <div id="messages" class="messages"></div>
+
+        <div id="typingIndicator" class="typing"></div>
+
+        <form id="messageForm" class="message-form" autocomplete="off">
+          <input id="messageInput" type="text" placeholder="Type a message..." />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/script.js" type="module"></script>
+</body>
+</html>
